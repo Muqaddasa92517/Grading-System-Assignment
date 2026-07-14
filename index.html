@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="grade-box">
+
+        <h1>Grade Calculator</h1>
+
+        <p class="text">
+            Enter your marks percentage to view your grade.
+        </p>
+
+        <input
+            type="number"
+            id="marks"
+            placeholder="Example: 78"
+            min="0"
+            max="100"
+        >
+
+        <button onclick="showGrade()">
+            Show Result
+        </button>
+
+        <div id="output" class="output">
+            Your result will appear here.
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./index.js"></script>
+
+</body>
+</html>
